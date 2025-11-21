@@ -211,7 +211,7 @@ animation-delay: 1s;
     box-shadow: 0px 5px 7px 5px #616161;
     
 }
-.aboutProfCard:hover{
+.aboutProfCard:hover, .aboutProfCard:active{
     color: #000;
     background: linear-gradient(45deg, #dfdede, #e3e1e1);
     box-shadow: 0px 2px 10px 5px #fff;
@@ -400,6 +400,7 @@ hr{
     #coderTasks{
         overflow: hidden;
         padding-bottom: 5%;
+        height: 100%;
     }
     #coderTasksContent{
         flex-direction: column;
