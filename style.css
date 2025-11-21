@@ -1,0 +1,413 @@
+
+@font-face {
+    font-family: interL;
+    src: url(./Inter-Light.otf);
+}
+@font-face {
+    font-family: interR;
+    src: url(./Inter-Regular.otf);
+}
+@font-face {
+    font-family: interB;
+    src: url(./Inter-Bold.otf);
+}
+@font-face {
+    font-family: bitter;
+    src: url(./Bitter-VariableFont_wght.ttf);
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background-color: #000;
+}
+*{
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+.fullSizeWrap{
+    height: 100vh;
+    width: 100vw;
+}
+#intro{
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('./andrew-kliatskyi-9l_R8EBQ7-c-unsplash.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+header{
+    padding-top: 1.5%;
+    padding-left: 2%;
+    padding-right: 2%;
+    height: 6vh;
+    animation-name: intro;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    opacity: 0
+    
+}
+#headerContent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#headerLogo{
+    font-family: bitter;
+    font-weight: 700;
+    color: transparent;
+    background: linear-gradient(45deg, #CBCBCB, #787878);
+    background-clip: text;
+   
+}
+nav{
+    display: flex;
+    gap: 15px;
+}
+.navLink{
+    font-family: interL;
+    text-decoration: none;
+    color: #ffffff77;
+    transition: all .2s ease;
+}
+.navLink:hover{
+    color: #fff;
+}
+.btn{
+    font-family: interR;
+    text-decoration: none;
+    border: 0.5px solid #ffffff77;
+    color: #ffffff77;
+    background-color: #1c1c1c;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 25px;
+    padding-left: 25px;
+    border-radius: 5px;
+    transition: all .2s ease;
+}
+.btn:hover, .btn:active{
+    border: 0.5px solid #fff;
+    color: #fff;
+}
+main{
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-left: 1%;
+    padding-right: 1%;
+}
+#introLabel{
+    font-family: interB;
+    font-weight: 700;
+    text-align: center;
+    color: #fff;
+    animation-name: intro;
+    animation-duration:1s;
+    animation-delay: 2s;
+    animation-fill-mode: forwards;
+    opacity: 0;
+}
+#introDesc{
+    font-family: InterR;
+    font-weight: 400;
+    text-align: center;
+    color: #fff;
+    animation-name: intro;
+    animation-duration:1s;
+    animation-delay: 2.5s;
+    animation-fill-mode: forwards;
+    opacity: 0;
+}
+
+#introBtn{
+    margin-top: 1%;
+    animation-name: intro;
+    animation-duration:1s;
+    animation-delay: 3s;
+    animation-fill-mode: forwards;
+    opacity: 0;
+}
+.lightWhiteBtn{
+    font-family: interR;
+    text-decoration: none;
+    color: #fff;
+    border: 1px solid #fff;
+    padding: 1%;
+    border-radius: 5px;
+    transition: all .2s ease;
+}
+.lightWhiteBtn:hover{
+    color: #000;
+    background-color: #fff;
+    border: 1px solid #000;
+    box-shadow: 0px 2px 10px 5px #fff;
+}
+
+
+
+
+/* Скрываем значок мобильного телефона */
+#ar-prompt, #ar-button {
+display: none;
+}
+
+/* Делаем 3D плеер на весь браузер */
+model-viewer {
+height: 50%;
+width: 100%;
+opacity: 0;
+animation-fill-mode: forwards;
+animation-name: intro;
+animation-duration: 3s;
+animation-delay: 1s;
+}
+
+#aboutProf{
+    background-color: #000;
+    padding-top: 3%;
+    padding-bottom: 3%;
+    padding-left: 4%;
+    padding-right: 4%;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    
+}
+#aboutProfLabel, #coderTasksLabel, #comunityLabel, #studyProgramLabel{
+    font-family: interB;
+    color: #fff;
+}
+#aboutProfDec{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-family: interR;
+    color: #fff;
+    overflow-y: hidden;
+}
+#aboutProfGrid{
+    padding-bottom: 10PX;
+    padding-left: 10px;
+    padding-right: 10px;
+    height: fit-content;
+    margin-top: 1%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    row-gap: 25px;
+}
+.aboutProfCard{
+    overflow-y: hidden;
+    background: #1c1c1c;
+    color: #fff;
+    border-radius: 5px;
+    width: fit-content;
+    padding: 30px;
+    text-align: left;
+    transition: all .2s ease;
+    box-shadow: 0px 5px 7px 5px #616161;
+    
+}
+.aboutProfCard:hover{
+    color: #000;
+    background: linear-gradient(45deg, #dfdede, #e3e1e1);
+    box-shadow: 0px 2px 10px 5px #fff;
+}
+.aboutProfCardLabel{
+    font-family: interB;
+    font-weight: 700;
+}
+.aboutProfCardDesc{
+    font-family: InterR;
+    font-weight: 400;
+}
+hr{
+    border-color: #000;
+}
+
+#coderTasks {
+    padding-top: 1%;
+   
+    padding-left: 4%;
+    padding-right: 4%;
+    height: 60vh;
+    
+    background: -webkit-linear-gradient(to top, #171724, #00000f);  /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to top, #171724, #00000f);
+}
+#coderTasksImg{
+    margin: 10px;
+    width: 150%;
+    height: 100%;
+    overflow-x: hidden;
+    filter: grayscale(100%);
+    border-radius: 5px;
+    box-shadow: 0px 5px 7px 5px #616161;
+    transition: all .2s ease;
+}
+#coderTasksImg:hover, #coderTasksImg:active{
+    filter: grayscale(0%);
+    box-shadow: 0px 2px 10px 5px #fff;
+}
+#coderTasksText{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+#coderTasksContent{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    align-items: center;
+    margin-top: 30px;
+    
+}
+#coderTasksDesc{
+    color: #fff;
+    font-family: InterR;
+    font-weight: 400;
+}
+
+#coderTasksList{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.coderTasksItem{
+    font-family: interR;
+    color: #fff;
+}
+
+#comunity{
+    background: -webkit-linear-gradient(to top, #000, #171724);  /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to top, #000, #171724);
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    padding-left: 4%;
+    padding-right: 4%;
+    text-align: center;
+    
+}
+#studyProgram{
+    padding-top: 1%;
+    
+    padding-left: 4%;
+    padding-right: 4%;
+    display: flex;
+    justify-content: center;
+    background-color: #000;
+    
+}
+#studyProgramLabel{
+    text-align: center;
+}
+.container {
+  padding: 30px;
+  
+}
+
+.container .box {
+  position: relative;
+  margin-bottom: 20px; /* Нижний отступ между элементами аккордеона */
+}
+
+.container .box:last-child {
+  margin-bottom: 0; /* Для последнего элемента нижний отступ убираем */
+}
+
+.container .box .label {
+  position: relative;
+  padding: 20px; /* Внутренний отступ для видимой части */
+  background-color: #1c1c1c; /* Цвет элемента аккордеона */
+  color: #fff; /* Цвет шрифта элемента аккордеона */
+  cursor: pointer; /* Меняем курсор при наведении */
+}
+
+.container .box .label::after {
+  content: "+"; /* Задаем иконку "+" для элемента аккордеона */
+  position: absolute;
+  top: 50%; /* Выравнивание по центру */
+  transform: translateY(-50%);
+  right: 20px;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.container .box.active .label::after {
+  content: "\2014"; /* Меняем иконку на "-" при нажатии на элемент */
+}
+
+.container .box .content {
+  position: relative;
+  background-color: #fff; /* Цвет фона контента */
+  overflow: hidden;
+  max-height: 0; /* Скрываем контент */
+  transition: 0.3s; /* Для плавности анимации */
+}
+
+.container .box .content p {
+  padding: 20px;
+}
+.label {
+    font-family: InterB;
+}
+.content > p{
+    font-family: InterR;
+}
+
+@keyframes intro {
+    0%{
+        opacity: 0;
+    }
+    100%{
+        opacity: 1;
+    }
+}
+
+@media (max-width: 770px) {
+    header{
+        padding-top: 3%;
+    }
+    nav {
+    display: none;
+   }
+   model-viewer {
+        height: 40%;
+        width: 100%;
+    }
+    #introBtn {
+        margin-top: 5%;
+        padding: 4%;
+    }
+    #aboutProf{
+        height: 100%;
+    }
+    #aboutProfGrid{
+        margin-top: 5%;
+        display: flex;
+        flex-direction: column ;
+        
+    }
+    .aboutProfCard{
+        overflow:visible;
+        margin-top: 10px;
+    }
+    #coderTasks{
+        overflow: hidden;
+        padding-bottom: 5%;
+    }
+    #coderTasksContent{
+        flex-direction: column;
+        
+    }
+    #coderTasksImg{
+    width: 70%;
+    
+    
+}
+  }

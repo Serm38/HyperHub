@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>HyperHub</title>
+    <link rel="stylesheet" href="./animate.css">
+    <link rel="stylesheet" href="./accordion.css">
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+</head>
+<body>
+    <div id="intro" class="fullSizeWrap">
+        <header>
+            <div id="headerContent">
+                <h1 id="headerLogo">//HYPERHUB</h1>
+                <nav>
+                    <a href="#aboutProf" class="navLink">О профессии</a>
+                    <a href="#" class="navLink">Об авторе</a>
+                    <a href="#" class="navLink">Программа курса</a>
+                </nav>
+                <a href="#" class="btn" id="startHeaderBtn">Начать →</a>
+            </div>
+        </header>
+        <main>
+
+        <model-viewer src="abstract_sphere.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1" autoplay camera-orbit="64.19deg 0.0000573deg 60.85m" field-of-view="30deg">
+            <div class="progress-bar hide" slot="progress-bar">
+                <div class="update-bar"></div>
+            </div>
+            <button slot="ar-button" id="ar-button">
+                View in your space
+            </button>
+            <div id="ar-prompt">
+                <img src="https://modelviewer.dev/shared-assets/icons/hand.png">
+            </div>
+        </model-viewer>
+
+
+
+            <div id="introText">
+                <h1 id="introLabel">Овладейте Web Разработкой</h1>
+                <p id="introDesc">Откройте для себя мир IT с нашей онлайн-школой. Мы предлагаем комплексное обучение Созданию сайтов, которое поможет вам освоить необходимые навыки для начала в востребованной профессии</p>
+            </div>
+
+            <a href="#aboutProf" id="introBtn" class="lightWhiteBtn">Попробовать</a>
+        </main>
+    </div>
+
+    <div id="aboutProf">
+        <h1 id="aboutProfLabel" class="wow fadeIn">Почему WEB?</h1>
+        <p id="aboutProfDec" class="wow fadeIn">Веб-разработка — это не просто профессия, это возможность изменить свою жизнь. Востребованность, высокие зарплаты и свобода выбора места работы делают её идеальным стартом в IT.</p>
+        <div id="aboutProfGrid">
+
+            <div class="aboutProfCard wow fadeIn">
+                <h2 class="aboutProfCardLabel">Высокий спрос</h2><br>
+                <hr><br>
+                <p class="aboutProfCardDesc">Более 6 000 вакансий веб-разработчиков ежемесячно в России (по данным Habr, 2024). Рынок постоянно нуждается в новых специалистах.</p>
+            </div>
+            <div class="aboutProfCard wow fadeIn">
+                <h2 class="aboutProfCardLabel">Достойная оплата</h2><br>
+                <hr><br>
+                <p class="aboutProfCardDesc">Средняя зарплата junior-разработчика стартует от 80 000 ₽, а middle-специалисты зарабатывают около 190 000 ₽.</p>
+            </div>
+            <div class="aboutProfCard wow fadeIn">
+                <h2 class="aboutProfCardLabel">Гибкий график</h2><br>
+                <hr><br>
+                <p class="aboutProfCardDesc">Возможность работать удалённо из любой точки мира, строя карьеру по своим правилам. Путешествуйте и работайте!</p>
+            </div>
+            <div class="aboutProfCard wow fadeIn">
+                <h2 class="aboutProfCardLabel">Гибкий график</h2><br>
+                <hr><br>
+                <p class="aboutProfCardDesc">Возможность работать удалённо из любой точки мира, строя карьеру по своим правилам. Путешествуйте и работайте!</p>
+            </div>
+            <div class="aboutProfCard wow fadeIn">
+                <h2 class="aboutProfCardLabel">Гибкий график</h2><br>
+                <hr><br>
+                <p class="aboutProfCardDesc">Возможность работать удалённо из любой точки мира, строя карьеру по своим правилам. Путешествуйте и работайте!</p>
+            </div>
+            <div class="aboutProfCard wow fadeIn">
+                <h2 class="aboutProfCardLabel">Гибкий график</h2><br>
+                <hr><br>
+                <p class="aboutProfCardDesc">Возможность работать удалённо из любой точки мира, строя карьеру по своим правилам. Путешествуйте и работайте!</p>
+            </div>
+
+        </div>
+    </div>
+    <div id="coderTasks">
+
+        
+        <div id="coderTasksContent">
+            <img class="wow fadeIn" id="coderTasksImg" src="./t.svg" alt="">
+            <div id="coderTasksText">
+                <h1 id="coderTasksLabel" class="wow fadeIn">Какие задачи решает разработчик?</h1>
+                <p class="wow fadeIn" id="coderTasksDesc">Веб-разработка — это создание и поддержка сайтов и веб-приложений. Веб-разработчик использует HTML, CSS, JavaScript и современные фреймворки, чтобы превратить дизайн в функциональный, интерактивный продукт. От написания кода до публикации проекта в интернете и отладки интерфейса — это все входит в круг задач специалиста.</p>
+            <ul class="wow fadeIn" id="coderTasksList">
+                <li class="coderTasksItem"><p class="coderTasksItem">1. Создание структуры страниц с HTML.</p></li>
+                <li class="coderTasksItem">2. Визуальное оформление с CSS.</li>
+                <li class="coderTasksItem">3. Добавление интерактивности с JavaScript.</li>
+                <li class="coderTasksItem">4. Использование фреймворков, таких как React и Redux.</li>
+                <li class="coderTasksItem">5. Публикация готовых проектов и поддержка.</li>
+            </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="comunity">
+        <h1 class="wow fadeIn" id="comunityLabel">кому подходит наш курс?</h1>
+        
+    </div>
+    <div id="studyProgram">
+        <div id="studyProgramContent">
+
+            <h1 class="wow fadeIn" id="studyProgramLabel">Программа курса</h1>
+    <div class="container">
+      <div class="box wow fadeIn">
+        <div class="label">Модуль 1</div>
+        <div class="content">
+          <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Esse
+            adipisci ex impedit itaque labore. Dolorum tempore ipsum autem
+            molestias corrupti possimus voluptate, quos accusamus esse maiores
+            dolorem qui eaque facilis nemo nulla, amet excepturi laborum eveniet
+            eligendi aperiam nostrum culpa. Possimus architecto saepe quidem
+            quam molestiae! Incidunt deleniti quas dolore temporibus nisi
+            voluptates non dolores excepturi dicta ducimus asperiores quam,
+            neque totam ratione reiciendis consequatur a quasi inventore vero
+            doloribus commodi? Dolorem consequatur laborum blanditiis.
+          </p>
+        </div>
+      </div>
+      <div class="box wow fadeIn">
+        <div class="label">Модуль 2</div>
+        <div class="content">
+          <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Esse
+            adipisci ex impedit itaque labore. Dolorum tempore ipsum autem
+            molestias corrupti possimus voluptate, quos accusamus esse maiores
+            dolorem qui eaque facilis nemo nulla, amet excepturi laborum eveniet
+            eligendi aperiam nostrum culpa. Possimus architecto saepe quidem
+            quam molestiae! Incidunt deleniti quas dolore temporibus nisi
+            voluptates non dolores excepturi dicta ducimus asperiores quam,
+            neque totam ratione reiciendis consequatur a quasi inventore vero
+            doloribus commodi? Dolorem consequatur laborum blanditiis.
+          </p>
+        </div>
+      </div>
+      <div class="box wow fadeIn">
+        <div class="label">Модуль 3</div>
+        <div class="content">
+          <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Esse
+            adipisci ex impedit itaque labore. Dolorum tempore ipsum autem
+            molestias corrupti possimus voluptate, quos accusamus esse maiores
+            dolorem qui eaque facilis nemo nulla, amet excepturi laborum eveniet
+            eligendi aperiam nostrum culpa. Possimus architecto saepe quidem
+            quam molestiae! Incidunt deleniti quas dolore temporibus nisi
+            voluptates non dolores excepturi dicta ducimus asperiores quam,
+            neque totam ratione reiciendis consequatur a quasi inventore vero
+            doloribus commodi? Dolorem consequatur laborum blanditiis.
+          </p>
+        </div>
+      </div>
+      <div class="box wow fadeIn">
+        <div class="label">Модуль 4</div>
+        <div class="content">
+          <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Esse
+            adipisci ex impedit itaque labore. Dolorum tempore ipsum autem
+            molestias corrupti possimus voluptate, quos accusamus esse maiores
+            dolorem qui eaque facilis nemo nulla, amet excepturi laborum eveniet
+            eligendi aperiam nostrum culpa. Possimus architecto saepe quidem
+            quam molestiae! Incidunt deleniti quas dolore temporibus nisi
+            voluptates non dolores excepturi dicta ducimus asperiores quam,
+            neque totam ratione reiciendis consequatur a quasi inventore vero
+            doloribus commodi? Dolorem consequatur laborum blanditiis.
+          </p>
+        </div>
+      </div>
+    </div>
+
+        </div>
+    </div>
+
+    <script src="./accordion.js"></script>
+    <script src="./script.js"></script>
+    <script src="./wow.min.js"></script>
+    <script>
+              new WOW().init();
+              </script>
+</body>
+</html>
